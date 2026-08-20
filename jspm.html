@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSPM College</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #333;
+        }
+
+        header {
+            background: #003b73;
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(0, 59, 115, 0.8),
+                rgba(0, 59, 115, 0.8)
+            ),
+            url("https://images.unsplash.com/photo-1564981797816-1043664bf78d")
+            center/cover;
+
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .section {
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #003b73;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .about p {
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .courses {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #003b73;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        .contact {
+            background: #e9f1f9;
+        }
+
+        .contact p {
+            margin: 10px;
+            font-size: 17px;
+        }
+
+        footer {
+            background: #003b73;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>JSPM College</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div>
+            <h2>Welcome to JSPM College</h2>
+            <p>Education • Excellence • Innovation</p>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+        <h2>About Us</h2>
+        <p>
+            JSPM College is committed to providing quality education,
+            modern facilities and opportunities for students to develop
+            their academic and professional skills. Our goal is to create
+            responsible and successful professionals for the future.
+        </p>
+    </section>
+
+    <!-- Courses -->
+    <section class="section" id="courses">
+        <h2>Our Courses</h2>
+
+        <div class="courses">
+
+            <div class="card">
+                <h3>Computer Engineering</h3>
+                <p>
+                    Learn programming, software development,
+                    databases and modern computer technologies.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Mechanical Engineering</h3>
+                <p>
+                    Study design, manufacturing, machines and
+                    modern mechanical engineering concepts.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Civil Engineering</h3>
+                <p>
+                    Explore construction, infrastructure,
+                    structural design and civil engineering.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Electronics Engineering</h3>
+                <p>
+                    Learn electronics, communication systems,
+                    embedded systems and automation.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p><strong>Address:</strong> JSPM College Campus, Pune, Maharashtra</p>
+        <p><strong>Email:</strong> info@jspmcollege.edu.in</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 JSPM College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
